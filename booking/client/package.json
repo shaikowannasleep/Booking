@@ -39,7 +39,7 @@
     "@testing-library/react": "^12.1.5",
     "@testing-library/user-event": "^14.6.1",
     "@vitejs/plugin-react": "latest",
-    "eslint": "^9",
+    "eslint": "^10",
     "eslint-plugin-react": "latest",
     "globals": "latest",
     "jsdom": "latest",
